@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Galeri Foto Saya</title>
+</head>
+<body>
+    <h2>Gambar 1</h2>
+    <img src="onepiece.jpg" alt="onepiece" title="onepiece" width="500" height="250">
+    <p>
+        quick brown fox jump over lazy dog quick brown fox jump over lazy dog 
+        quick brown fox jump over lazy dog quick brown fox jump over lazy dog 
+        quick brown fox jump over lazy dog quick brown fox jump over lazy dog 
+        quick brown fox jump over lazy dog quick brown fox jump over lazy dog 
+    </p>
+
+    <h2>Gambar 2</h2>
+    <img src="dikkz/kelaskink.jpg" alt="kelaskink" title="kelaskink" width="500" height="250">
+    <p>
+        Pemandangan adalah keadaan alam, terutama keindahan alam yang dapat dilihat oleh mata.
+    </p>
+</body>
+</html>
